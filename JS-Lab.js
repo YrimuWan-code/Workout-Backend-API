@@ -44,3 +44,4 @@ function calculateDiscountedPrice(originalPrice, discountPercentage) {
 
 // Example usage:
 console.log(calculateDiscountedPrice(100, 20)); // Output: 80
+
