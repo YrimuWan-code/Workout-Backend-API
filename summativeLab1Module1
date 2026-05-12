@@ -1,0 +1,12 @@
+function add (a,b) {return a+b;}
+function subtract (a,b) {return a-b;}   
+function multiply (a,b) {return a*b;}
+function divide (a,b) {return a/b;}
+
+// history array
+const history = [
+  { operation: 'add', operands: [a, b], result: add(a, b) },
+  { operation: 'subtract', operands: [a, b], result: subtract(a, b) },
+  { operation: 'multiply', operands: [a, b], result: multiply(a, b) },
+  { operation: 'divide', operands: [a, b], result: divide(a, b) }
+];

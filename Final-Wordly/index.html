@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wordly</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>Wordly</h1>
+    <p>Look up word definitions</p>
+  </header>
+
+  <section>
+    <form id="word-form">
+      <input type="text" id="input" placeholder="Enter a word..." required />
+      <button type="submit" id="search">Search</button>
+    </form>
+
+    <div id="saved-words">
+      <h3>Saved Words</h3>
+      <ul></ul>
+    </div>
+
+    <button id="save-btn" style="display: none">Save Word</button>
+    <div id="error" style="display: none"></div>
+    <div id="results" style="display: none"></div>
+  </section>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
